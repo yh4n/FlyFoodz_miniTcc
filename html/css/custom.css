@@ -1,0 +1,44 @@
+@charset "UTF-8";
+/* YOUR CUSTOM CSS */
+#filters_col .filter_type ul {
+    display: block !important;
+    height: auto !important;
+    overflow: visible !important;
+    padding-left: 0 !important;
+    margin-top: 10px !important;
+}
+
+#filters_col .filter_type ul li {
+    display: block !important;
+    padding: 5px 0 !important;
+}
+
+#filters_col .filter_type label {
+    display: flex !important;
+    align-items: center !important;
+    gap: 5px;
+}
+#thumb img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 150px; /* tamanho padrão do template */
+    max-height: 150px;
+    border-radius: 50%;
+    object-fit: cover !important;
+    object-position: center;
+}
+.restaurante-header {
+    min-height: 380px; /* aumenta o fundo */
+    padding: 60px 0;   /* espaço interno */
+}
+
+#subheader #sub_content {
+    padding-top: 40px;
+    text-align: center;
+}
+
+#thumb img {
+    border: 4px solid rgba(255,255,255,0.5);
+}
+
+
